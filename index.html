@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TEJBILLING: दुकान का बिल, स्टॉक और हिसाब</title>
+<meta name="description" content="TEJBILLING से GST बिल, स्टॉक, उधार और खाते एक जगह। हिन्दी और English में, Windows कंप्यूटर के लिए।">
+<meta name="robots" content="noindex">
+<link rel="icon" href="img/icon-192.png">
+<style>
+:root{--ink:#12312b;--soft:#48635c;--paper:#f3faf7;--sheet:#fcfffd;--line:#cfe0d9;--rust:#b4561a;--margin:#e9a77a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.7 "Nirmala UI","Noto Sans Devanagari","Segoe UI",system-ui,sans-serif}
+html[lang=hi] .en,html[lang=en] .hi{display:none!important}
+a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--rust);outline-offset:3px;border-radius:6px}
+.w{max-width:1120px;margin:0 auto;padding:0 24px}
+header .w{display:flex;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px}
+header img{width:46px;height:46px}.nm{line-height:1.2}.nm b{font-size:20px;letter-spacing:.02em;display:block}.nm span{font-size:14px;color:var(--soft)}
+.lg{margin-left:auto;display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--sheet)}
+.lg button{border:0;background:none;font:inherit;font-size:15px;padding:8px 14px;min-height:44px;color:var(--soft);cursor:pointer}.lg button[aria-pressed=true]{background:var(--ink);color:#fff}
+h1{font-size:clamp(34px,5.4vw,60px);line-height:1.22;margin:44px 0 16px;max-width:17ch;font-weight:700;text-wrap:balance}
+h2{font-size:clamp(26px,3.3vw,38px);line-height:1.3;margin:0 0 12px;font-weight:700;text-wrap:balance}
+p{margin:0 0 14px;max-width:60ch}.lead{font-size:20px;color:var(--soft)}
+.act{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center;margin:26px 0 12px}
+.btn{background:var(--rust);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:13px 26px;border-radius:10px;min-height:52px}.btn:hover{background:#98460f}
+.test{font-size:16px;color:var(--soft);max-width:62ch}
+.shot{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:var(--sheet);box-shadow:0 18px 40px -22px rgba(18,49,43,.45)}
+.hero .shot{margin:34px 0 0}
+section.w{padding-top:84px}
+/* the features are written like a page of the app's own register, with its margin line */
+.book{background:var(--sheet);border-top:3px solid var(--ink);border-bottom:3px solid var(--ink);margin:26px 0 0;padding:0}
+.book div{display:grid;grid-template-columns:230px 1fr;border-bottom:1px solid var(--line)}.book div:last-child{border:0}
+.book dt{font-weight:700;font-size:19px;padding:17px 20px;border-right:2px solid var(--margin)}.book dd{margin:0;padding:17px 24px;color:var(--soft);max-width:72ch}
+.two{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:center}.two+.two{margin-top:76px}.two.r{grid-template-columns:7fr 5fr}.two.r>:first-child{order:2}
+.data{background:var(--ink);color:#eaf5f1;margin-top:96px;padding:68px 0}.data p{color:#bfd6ce}.data .g{display:grid;grid-template-columns:1fr 1fr;gap:20px 56px}
+ol{margin:22px 0 0;padding:0 0 0 1.3em;max-width:62ch}li{margin:0 0 12px;padding-left:6px}li::marker{font-weight:700;color:var(--rust)}
+footer{margin-top:88px;border-top:1px solid var(--line);padding:30px 0 44px;font-size:16px;color:var(--soft)}footer .w{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}footer a{display:inline-block;padding:8px 0}.mail{font-size:clamp(19px,3vw,26px);font-weight:700;overflow-wrap:anywhere}
+@media(max-width:800px){body{font-size:16.5px}.w{padding:0 18px}h1{margin-top:26px}section.w{padding-top:60px}.book div{grid-template-columns:1fr}.book dt{border:0;padding:15px 18px 0}.book dd{padding:2px 18px 15px}.book{border-left:2px solid var(--margin)}.two,.two.r,.data .g{grid-template-columns:1fr;gap:22px}.two.r>:first-child{order:0}.two+.two{margin-top:54px}.data{margin-top:68px;padding:50px 0}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="w"><img src="img/icon-192.png" alt="" width="46" height="46"><div class="nm"><b>TEJBILLING</b><span>by Rejotej</span></div>
+<div class="lg" role="group" aria-label="भाषा / Language"><button type="button" data-l="hi" aria-pressed="true" lang="hi">हिन्दी</button><button type="button" data-l="en" aria-pressed="false" lang="en">English</button></div></div></header>
+<main>
+<div class="hero w">
+<h1><span class="hi">दुकान का बिल, स्टॉक और उधार, सब एक जगह</span><span class="en">Bills, stock and dues of your shop in one place</span></h1>
+<p class="lead"><span class="hi">TEJBILLING छोटी दुकानों के लिए GST बिल और हिसाब का ऐप है। Windows कंप्यूटर पर चलता है, हिन्दी और English दोनों में।</span><span class="en">TEJBILLING is a GST billing and accounts app for small shops. It runs on a Windows computer, in Hindi and English.</span></p>
+<div class="act"><a class="btn" href="https://tejasvijogendra90-cmd.github.io/pc-test/"><span class="hi">ऐप खोलकर देखें</span><span class="en">Open the app</span></a><a href="mailto:support@tejsoftware.com"><span class="hi">सवाल पूछें</span><span class="en">Ask a question</span></a></div>
+<p class="test"><span class="hi">ऐप अभी टेस्टिंग में है। देखने के लिए "नमूना डेटा भरें" दबाएँ, दुकान का असली हिसाब अभी इसमें न रखें।</span><span class="en">The app is still being tested. Press "Fill sample data" to look around, and do not keep your shop's real accounts in it yet.</span></p>
+<img class="shot hi" src="img/sale-hi.webp" width="1800" height="1013" alt="TEJBILLING में बिक्री का बिल: ग्राहक, सामान, GST और कुल रकम"><img class="shot en" loading="lazy" src="img/sale-en.webp" width="1800" height="1013" alt="A sale bill in TEJBILLING with customer, items, GST and total">
+</div>
+<section class="w">
+<h2><span class="hi">रोज़ के काम, एक ही रजिस्टर में</span><span class="en">Daily work, in one register</span></h2>
+<dl class="book">
+<div><dt><span class="hi">बिक्री और ख़रीद</span><span class="en">Sales and purchases</span></dt><dd><span class="hi">सामान चुनते ही CGST, SGST या IGST अपने आप जुड़ता है। F1 दबाते ही बिल सेव।</span><span class="en">Choose the items and CGST, SGST or IGST is worked out. Press F1 to save the bill.</span></dd></div>
+<div><dt><span class="hi">स्टॉक</span><span class="en">Stock</span></dt><dd><span class="hi">हर बिल के साथ स्टॉक घटता-बढ़ता है। कम स्टॉक और एक्सपायरी वाला सामान अलग दिखता है।</span><span class="en">Stock changes with every bill. Low stock and items near expiry are shown separately.</span></dd></div>
+<div><dt><span class="hi">उधार और भुगतान</span><span class="en">Dues and payments</span></dt><dd><span class="hi">किससे कितना लेना है, किसे कितना देना है और कितने दिन से, हर खाते में साफ़।</span><span class="en">Who owes you, whom you owe and for how many days, clear in every account.</span></dd></div>
+<div><dt><span class="hi">PDF से ख़रीद</span><span class="en">Purchases from PDF</span></dt><dd><span class="hi">सप्लायर के PDF बिल से सामान और रकम पढ़ता है। आप जाँचकर सेव करते हैं।</span><span class="en">Reads items and amounts from a supplier's PDF bill. You check it and then save.</span></dd></div>
+<div><dt><span class="hi">खाते और रिपोर्ट</span><span class="en">Accounts and reports</span></dt><dd><span class="hi">कैश बुक, बैंक बुक, लाभ-हानि, बैलेंस शीट और अकाउंटेंट के लिए GST रिपोर्ट।</span><span class="en">Cash book, bank book, profit and loss, balance sheet and a GST report for your accountant.</span></dd></div>
+</dl>
+</section>
+<section class="w">
+<div class="two"><div><h2><span class="hi">उधार याद रखने की ज़रूरत नहीं</span><span class="en">No need to remember dues</span></h2><p><span class="hi">ग्राहक का नाम, बाक़ी रकम और कितने दिन हुए, एक स्क्रीन पर। वहीं से याद दिलाने का संदेश और पूरा स्टेटमेंट बनता है।</span><span class="en">Customer, amount due and number of days on one screen. Make a reminder message or a full statement from there.</span></p></div><div><img class="shot hi" loading="lazy" src="img/due-hi.webp" width="1800" height="1013" alt="ग्राहकों के बाक़ी पैसे की सूची"><img class="shot en" loading="lazy" src="img/due-en.webp" width="1800" height="1013" alt="List of customer dues"></div></div>
+<div class="two r"><div><h2><span class="hi">बिल छापें या PDF बनाएँ</span><span class="en">Print the bill or make a PDF</span></h2><p><span class="hi">HSN, GST और कुल रकम के साथ साफ़ बिल। अपनी दुकान का logo, शर्तें और काग़ज़ का नाप आप चुनते हैं।</span><span class="en">A clear bill with HSN, GST and total. You choose your shop's logo, terms and paper size.</span></p></div><div><img class="shot hi" loading="lazy" src="img/print-hi.webp" width="1800" height="1013" alt="छपने को तैयार GST बिल"><img class="shot en" loading="lazy" src="img/print-en.webp" width="1800" height="1013" alt="A GST bill ready to print"></div></div>
+<div class="two"><div><h2><span class="hi">कौन सा सामान कितना बचा</span><span class="en">What is left on the shelf</span></h2><p><span class="hi">हर सामान का स्टॉक, उसकी क़ीमत और उस पर हुआ मुनाफ़ा एक सूची में।</span><span class="en">Stock, value and profit of every item in one list.</span></p></div><div><img class="shot hi" loading="lazy" src="img/stock-hi.webp" width="1800" height="1013" alt="स्टॉक रिपोर्ट"><img class="shot en" loading="lazy" src="img/stock-en.webp" width="1800" height="1013" alt="Stock report"></div></div>
+</section>
+<div class="data"><div class="w"><h2><span class="hi">आपका हिसाब आपके कंप्यूटर में</span><span class="en">Your accounts stay on your computer</span></h2><div class="g">
+<p><span class="hi">बिल, ग्राहक और स्टॉक हमारे किसी सर्वर पर नहीं जाते। एक बार खुलने के बाद ऐप बिना internet भी चलता है।</span><span class="en">Bills, customers and stock do not go to any server of ours. Once opened, the app also works without internet.</span></p>
+<p><span class="hi">इसलिए बैकअप लेना आपका काम है। ऐप बैकअप की याद दिलाता है और बैकअप फ़ाइल से पूरा हिसाब वापस लाता है।</span><span class="en">So taking a backup is up to you. The app reminds you, and brings all accounts back from the backup file.</span></p></div></div></div>
+<section class="w">
+<h2><span class="hi">ऐसे शुरू करें</span><span class="en">How to start</span></h2>
+<ol><li><span class="hi">कंप्यूटर पर ऐप खोलें और भाषा चुनें।</span><span class="en">Open the app on a computer and choose the language.</span></li><li><span class="hi">"नमूना डेटा भरें" दबाकर बिल, स्टॉक और रिपोर्ट देखें।</span><span class="en">Press "Fill sample data" and look at bills, stock and reports.</span></li><li><span class="hi">कुछ समझ न आए तो ऐप में मदद खोलें। पूरी गाइड हिन्दी और English में है।</span><span class="en">If something is not clear, open Help in the app. The full guide is in Hindi and English.</span></li></ol>
+</section>
+<section class="w"><h2><span class="hi">कोई दिक़्क़त या सुझाव?</span><span class="en">A problem or a suggestion?</span></h2><p><span class="hi">हमें लिखें। क्या दबाया और क्या हुआ, यह बताएँगे तो मदद जल्दी होगी।</span><span class="en">Write to us. Tell us what you pressed and what happened, so we can help faster.</span></p><a class="mail" href="mailto:support@tejsoftware.com">support@tejsoftware.com</a></section>
+</main>
+<footer><div class="w"><span>TEJBILLING by Rejotej</span><a href="https://tejasvijogendra90-cmd.github.io/pc-test/privacy-policy.html"><span class="hi">गोपनीयता नीति</span><span class="en">Privacy Policy</span></a><a href="https://tejasvijogendra90-cmd.github.io/pc-test/terms.html"><span class="hi">उपयोग की शर्तें</span><span class="en">Terms of Use</span></a></div></footer>
+<script>
+(function(){ var B = document.querySelectorAll('.lg button'), T = { hi:'TEJBILLING: दुकान का बिल, स्टॉक और हिसाब', en:'TEJBILLING: bills, stock and accounts for shops' };
+function set(l){ document.documentElement.lang = l; document.title = T[l]; B.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.l === l); }); try{ localStorage.setItem('tb-site-lang', l); }catch(e){} }
+B.forEach(function(b){ b.onclick = function(){ set(b.dataset.l); }; }); try{ if(localStorage.getItem('tb-site-lang') === 'en') set('en'); }catch(e){} })();
+</script>
+</body>
+</html>
