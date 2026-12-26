@@ -28,7 +28,7 @@ html[lang=hi] .en,html[lang=en] .hi{display:none!important}
 a{color:inherit}a:focus-visible,button:focus-visible{outline:3px solid var(--rust);outline-offset:3px;border-radius:6px}
 .w{max-width:1120px;margin:0 auto;padding:0 24px}
 header .w{display:flex;align-items:center;gap:12px;padding-top:16px;padding-bottom:16px}
-header img{width:46px;height:46px}.nm{line-height:1.2}.nm b{font-size:20px;letter-spacing:.02em;display:block}.nm span{font-size:14px;color:var(--soft)}
+header img{width:46px;height:46px}.nm{line-height:1.2}.nm b{font-size:20px;letter-spacing:.02em;display:block}.nm span{font-size:14px;color:var(--soft)}.by{display:flex;align-items:center;gap:5px}header .by img{width:18px;height:18px}
 .lg{margin-left:auto;display:flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;background:var(--sheet)}
 .lg button{border:0;background:none;font:inherit;font-size:15px;padding:8px 14px;min-height:44px;color:var(--soft);cursor:pointer}.lg button[aria-pressed=true]{background:var(--ink);color:#fff}
 h1{font-size:clamp(34px,5.4vw,60px);line-height:1.22;margin:44px 0 16px;max-width:17ch;font-weight:700;text-wrap:balance}
@@ -55,7 +55,7 @@ footer{margin-top:88px;border-top:1px solid var(--line);padding:30px 0 44px;font
 </style>
 </head>
 <body>
-<header><div class="w"><img src="img/icon-192.png" alt="" width="46" height="46"><div class="nm"><b>REJOBAHI&trade;</b><span>by REJOTEJ SOFTWARE&trade;</span></div>
+<header><div class="w"><img src="img/icon-192.png" alt="" width="46" height="46"><div class="nm"><b>REJOBAHI&trade;</b><span class="by"><img src="img/rejotej-192.png" alt="REJOTEJ SOFTWARE logo">A product by REJOTEJ SOFTWARE&trade;</span></div>
 <div class="lg" role="group" aria-label="भाषा / Language"><button type="button" data-l="hi" aria-pressed="true" lang="hi">हिन्दी</button><button type="button" data-l="en" aria-pressed="false" lang="en">English</button></div></div></header>
 <main>
 <div class="hero w">
@@ -110,7 +110,7 @@ footer{margin-top:88px;border-top:1px solid var(--line);padding:30px 0 44px;font
 </section>
 <section class="w"><h2><span class="hi">कोई दिक़्क़त या सुझाव?</span><span class="en">A problem or a suggestion?</span></h2><p><span class="hi">हमें लिखें। क्या दबाया और क्या हुआ, यह बताएँगे तो मदद जल्दी होगी।</span><span class="en">Write to us. Tell us what you pressed and what happened, so we can help faster.</span></p><a class="mail" href="mailto:support@tejsoftware.com">support@tejsoftware.com</a></section>
 </main>
-<footer><div class="w"><span class="co"><img src="img/rejotej-192.png" alt="REJOTEJ SOFTWARE logo" width="28" height="28">REJOBAHI&trade; by REJOTEJ SOFTWARE&trade;</span><a href="download/"><span class="hi">डाउनलोड</span><span class="en">Download</span></a><a href="https://www.youtube.com/watch?v=0onFlr3Hkws" target="_blank" rel="noopener"><span class="hi">हमारा वीडियो चैनल</span><span class="en">Our video channel</span></a><a href="privacy-policy.html"><span class="hi">गोपनीयता नीति</span><span class="en">Privacy Policy</span></a><a href="terms.html"><span class="hi">उपयोग की शर्तें</span><span class="en">Terms of Use</span></a><a href="refund-policy.html"><span class="hi">पैसा वापसी</span><span class="en">Refunds</span></a><a href="contact.html"><span class="hi">संपर्क</span><span class="en">Contact</span></a><a href="#plans"><span class="hi">दाम</span><span class="en">Prices</span></a></div></footer>
+<footer><div class="w"><span class="co"><img src="img/rejotej-192.png" alt="REJOTEJ SOFTWARE logo" width="28" height="28">REJOBAHI&trade;, a product by REJOTEJ SOFTWARE&trade;</span><a href="download/"><span class="hi">डाउनलोड</span><span class="en">Download</span></a><a href="https://www.youtube.com/watch?v=0onFlr3Hkws" target="_blank" rel="noopener"><span class="hi">हमारा वीडियो चैनल</span><span class="en">Our video channel</span></a><a href="privacy-policy.html"><span class="hi">गोपनीयता नीति</span><span class="en">Privacy Policy</span></a><a href="terms.html"><span class="hi">उपयोग की शर्तें</span><span class="en">Terms of Use</span></a><a href="refund-policy.html"><span class="hi">पैसा वापसी</span><span class="en">Refunds</span></a><a href="contact.html"><span class="hi">संपर्क</span><span class="en">Contact</span></a><a href="#plans"><span class="hi">दाम</span><span class="en">Prices</span></a></div></footer>
 <script>
 (function(){ var B = document.querySelectorAll('.lg button'), T = { hi:'REJOBAHI Software Download: दुकान का GST बिल, स्टॉक और हिसाब', en:'REJOBAHI Software Download: GST bills, stock and accounts for shops' };
 function set(l){ document.documentElement.lang = l; document.title = T[l]; B.forEach(function(b){ b.setAttribute('aria-pressed', b.dataset.l === l); }); try{ localStorage.setItem('tb-site-lang', l); }catch(e){} }
